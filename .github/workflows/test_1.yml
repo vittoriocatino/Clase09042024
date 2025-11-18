@@ -1,0 +1,20 @@
+name: Test 1 Workflow
+
+on:
+  push:
+    branches:
+      - test_1
+
+jobs:
+  print-messages:
+    runs-on: ubuntu-latest
+    
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v3
+      
+      - name: Imprimir mensajes
+        run: |
+          echo "Impresión 1"
+          echo "Impresión 2"
+          echo "Impresión 3"
